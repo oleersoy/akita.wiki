@@ -1,6 +1,8 @@
-## Moving Queries Into Stores?
+Possible Refactoring
 
-### Current
+### Moving Queries Into Stores?
+
+#### Current
 
 Currently we inject the store into the query and then build query methods on the query like this:
 
@@ -21,12 +23,14 @@ export class ProductsQuery extends QueryEntity<State, Product> {
 }
 ```
 
-### Future
+#### Future
 
 ```
 let products:Array<Product> = productStore.filter((entity)=>entity.title.toLowerCase().includes(value));
 ```
 
+### ID Type
+Akita has an `ID` Type for IDs.  Is this needed? Could Akita just rely on anything that is unique and has `id` as the key by default, and then allow the `id` key to be configurable, but be any type that is globally unique for all instances?
 
 # Tasks
 
