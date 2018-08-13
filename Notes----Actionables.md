@@ -28,3 +28,11 @@ let products:Array<Product> = productStore.filter((entity)=>entity.title.toLower
 ```
 
 
+# Tasks
+
+## Update subscribe method arguments [within the second tutorial](https://engineering.datorama.com/building-a-shopping-cart-in-angular-using-akita-c41f6a6f7255)?
+
+The method:
+```
+this.productsService.get().subscribe();
+```
