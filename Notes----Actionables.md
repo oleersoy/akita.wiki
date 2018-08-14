@@ -40,3 +40,12 @@ The method:
 ```
 this.productsService.get().subscribe();
 ```
+
+## What does Redux do?
+
+So I was wondering why Redux needs actions and Reducers and I asked about it here:
+
+https://stackoverflow.com/questions/51830554/why-does-redux-need-actions-and-reducers
+
+Looks like there's a lot of confusion with respect to mapping and filtering and undo / redo functionality.  I think Eclispe EMF command patterns might be a better fit in general now that we have Typescript.
+
