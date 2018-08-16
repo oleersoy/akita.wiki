@@ -70,3 +70,5 @@ export class TodosStore extends EntityStore<State, Todo> {
 ```
 
 I found this a bit confusing at first ... wondering if it's better to separate the two?  Might lead to cleaner code and better readability and make it easier to grasp Akita ...
+
+The reason I found it confusing is that Entity stores are explained as being stores for entities ... OK simple enough ... and then we go ahead and push unstructured data into it ... wait a minute what going on ...?
