@@ -40,12 +40,33 @@ The method:
 ```
 this.productsService.get().subscribe();
 ```
+## Redux
 
-## What does Redux do?
+### Accessing Redux change history?
 
-So I was wondering why Redux needs actions and Reducers and I asked about it here:
+### Turning off Redux change history?
 
-https://stackoverflow.com/questions/51830554/why-does-redux-need-actions-and-reducers
+## State
 
-Looks like there's a lot of confusion with respect to mapping and filtering and undo / redo functionality.  I think Eclispe EMF command patterns might be a better fit in general now that we have Typescript.
+### Mixing General and Entity State
 
+It looks like we can keep both general and entity state in a store?  For example the todo app does this:
+
+```
+const initialState = {
+  ui: { filter: VISIBILITY_FILTER.SHOW_ALL }
+};
+
+@Injectable({
+  providedIn: 'root'
+})
+@StoreConfig({ name: 'todos' })
+export class TodosStore extends EntityStore<State, Todo> {
+  constructor() {
+    super(initialState);
+  }
+}
+
+```
+
+I found this a bit confusing at first ... wondering if it's better to separate the two?  Might lead to cleaner code and better readability and make it easier to grasp Akita ...
