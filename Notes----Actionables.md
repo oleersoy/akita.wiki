@@ -79,7 +79,7 @@ The reason I found it confusing is that Entity stores are explained as being sto
 These seem somewhat redundant.  For example we already have a `Todo` interface for a todo type.  So why define yet another interface like this:
 
 ```
-export interface State extends EntityState<Todo> {
+export interface TodoState extends EntityState<Todo> {
   ui: {
     filter: VISIBILITY_FILTER
   };
